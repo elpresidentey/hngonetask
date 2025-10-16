@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive and accessible profile card component">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <main class="container">
+        <article class="profile-card" data-testid="test-profile-card" aria-labelledby="profile-name">
+            <header class="profile-header">
+                <figure class="profile-image" data-testid="test-user-avatar">
+                    <img id="avatar-image" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Profile picture of Jane Doe" width="150" height="150">
+                    <div class="avatar-upload">
+                        <label for="avatar-upload" class="upload-label">
+                            <i class="fas fa-camera"></i>
+                            <span class="sr-only">Upload new photo</span>
+                        </label>
+                        <input type="file" id="avatar-upload" accept="image/*" class="visually-hidden">
+                    </div>
+                </figure>
+                <div class="profile-info">
+                    <h2 id="profile-name" data-testid="test-user-name">Isis Aphrodite</h2>
+                    <p class="timestamp" data-testid="test-user-time"></p>
+                </div>
+            </header>
+
+            <section class="profile-section">
+                <h3>About</h3>
+                <p class="bio" data-testid="test-user-bio">
+                    Passionate about creating accessible and responsive web experiences. 
+                    Loves open source, coffee, and hiking in the mountains.
+                </p>
+            </section>
+
+            <section class="profile-section" data-testid="test-user-hobbies">
+                <h3>Hobbies</h3>
+                <ul class="hobbies-list">
+                    <li>Web Development</li>
+                    <li>Open Source Contributions</li>
+                    <li>Hiking</li>
+                    <li>Photography</li>
+                    <li>Reading</li>
+                </ul>
+            </section>
+
+            <section class="profile-section" data-testid="test-user-dislikes">
+                <h3>Dislikes</h3>
+                <ul class="dislikes-list">
+                    <li>Poor accessibility</li>
+                    <li>Slow websites</li>
+                    <li>Unreadable code</li>
+                </ul>
+            </section>
+
+            <nav class="social-links" data-testid="test-user-social-links" aria-label="Social media links">
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" 
+                   data-testid="test-user-social-twitter" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                   data-testid="test-user-social-github" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                   data-testid="test-user-social-linkedin" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer"
+                   data-testid="test-user-social-dribbble" aria-label="Dribbble">
+                    <i class="fab fa-dribbble"></i>
+                </a>
+            </nav>
+        </article>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
